@@ -24,7 +24,8 @@ export const GROUP_ICONS = {
   SmartPerfetto: '🔍',
   Thread: '🧵',
   Tool: '🔧',
-  UML: '📐'
+  UML: '📐',
+  快启: '🚀'
 }
 
 export function iconOf(group) {

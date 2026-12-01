@@ -37,3 +37,5 @@ git rebase --continue
 ```
 
 [提交信息](#scenario-修改历史某次-commit-的提交信息) 和 [提交内容](#scenario-修改历史某次-commit-的提交内容)的修改不会改变已经commit的顺序和commit的时间点，但是会改变从修改的那条commit开始一直到HEAD的commit hash值
+
+如果只想改**最近一次**提交，不用进 rebase -i，直接 [amend](./Amend.md) 更简单。
